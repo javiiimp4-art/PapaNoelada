@@ -67,11 +67,11 @@ export function Navbar() {
         </div>
       </div>
 
-      <div className="max-w-[1140px] mx-auto px-4 sm:px-6 lg:px-8 h-14 flex items-center justify-between gap-8">
+      <div className="w-full px-5 sm:px-8 lg:px-12 xl:px-16 h-14 flex items-center justify-between gap-4 sm:gap-6 lg:gap-8">
         {/* Zone 1: Single-line brand wordmark */}
         <a
           href="#inicio"
-          className="font-display text-xl sm:text-2xl font-extrabold tracking-tight text-[#F7F5F2] whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C81E2B] rounded-sm"
+          className="font-display text-lg sm:text-xl lg:text-2xl font-extrabold tracking-tight text-[#F7F5F2] whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C81E2B] rounded-sm"
         >
           PAPA NOELADA MOTERA
         </a>
@@ -79,7 +79,7 @@ export function Navbar() {
         {/* Zone 2: Clean single-line navigation links */}
         <nav
           aria-label="Navegación principal"
-          className="hidden lg:flex items-center gap-5 xl:gap-6 text-sm font-medium text-[#D4D4D8]"
+          className="hidden lg:flex items-center gap-5 xl:gap-8 2xl:gap-10 text-sm font-medium text-[#D4D4D8]"
         >
           {NAV_LINKS.map((link) => (
             <a
@@ -120,7 +120,7 @@ export function Navbar() {
         <nav
           id="mobile-navigation-drawer"
           aria-label="Menú móvil"
-          className="lg:hidden bg-[#111115]/98 backdrop-blur-md border-b border-white/15 shadow-2xl px-4 py-4"
+          className="lg:hidden bg-[#111115]/98 backdrop-blur-md border-b border-white/15 shadow-2xl px-5 sm:px-8 py-4"
         >
           <ul className="grid grid-cols-2 gap-2">
             {NAV_LINKS.map((link) => (

@@ -8,7 +8,7 @@ import { SponsorsSection } from './components/SponsorsSection';
 import { FaqContactFooter } from './components/FaqContactFooter';
 import { DataEditorDrawer } from './components/DataEditorDrawer';
 
-const STORAGE_KEY = 'papanoelada_event_config_v6';
+const STORAGE_KEY = 'papanoelada_event_config_v7';
 
 export default function App() {
   const [eventData, setEventData] = useState<EventConfig>(() => {

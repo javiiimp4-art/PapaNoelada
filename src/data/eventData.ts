@@ -229,12 +229,10 @@ export const DEFAULT_EVENT_DATA: EventConfig = {
       id: 'ano-1',
       yearLabel: 'AÑO 1',
       editionTitle: 'Primera Edición · El arranque',
-      date: '[EDITAR DATOS: Fecha Año 1]',
-      participants: '[EDITAR: +XXX participantes]',
+      date: 'Domingo 21 de diciembre · 10:00 h',
+      participants: '+200 motos',
       raised: '[EDITAR: XXX € / kg / juguetes]',
       cause: '[EDITAR DATOS: Causa apoyada Año 1]',
-      image: '/src/assets/images/about_riders_gathering_1796982778331.jpg',
-      imageAlt: 'Participantes reunidos antes de iniciar la caravana motera navideña',
       story:
         '[EDITAR DATOS: Añade aquí la anécdota de cómo nació la primera Papanoelada, cuántas motos os juntasteis por primera vez y qué momento marcó aquel primer recorrido.]',
     },
@@ -243,7 +241,7 @@ export const DEFAULT_EVENT_DATA: EventConfig = {
       yearLabel: '2º AÑO · ACTUAL',
       editionTitle: 'Segunda Edición · 2º año rodando',
       date: 'Domingo 21 de diciembre · 10:00 h',
-      participants: '[EDITAR: Plazas de esta edición]',
+      participants: '+200 motos',
       raised: '[Campaña solidaria activa]',
       cause: '[EDITAR DATOS: Causa apoyada 2º Año]',
       story:
