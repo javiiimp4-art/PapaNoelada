@@ -1,0 +1,6 @@
+{
+  "name": "Papa Noelada Motera Solidaria",
+  "description": "Web oficial de la Papa Noelada Motera Solidaria: 2º año recorriendo kilómetros de ilusión, motor, Navidad y solidaridad real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
